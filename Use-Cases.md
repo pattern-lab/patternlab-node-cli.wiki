@@ -7,7 +7,7 @@ An attempt to document and think through Pattern Lab Node CLI use cases and how 
 ### Command
 
 ```
-patternlab -build
+patternlab build
 ```
 
 ### Outcome
@@ -32,7 +32,7 @@ patternlab init
 ### Command
 
 ```
-patternlab -build -config <path>
+patternlab build --config <path>
 ```
 
 ### Outcome
