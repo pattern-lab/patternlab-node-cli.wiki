@@ -1,4 +1,4 @@
-An attempt to document and think through Pattern Lab Node CLI use cases and how it works within larger ecosystems
+An attempt to document and think through Pattern Lab Node CLI use cases and how it works within larger ecosystems. Part of the [PL Node 3.0 discussion](https://github.com/pattern-lab/patternlab-node/issues/603)
 
 ## 1. Run Build without Gulp/Grunt
 
