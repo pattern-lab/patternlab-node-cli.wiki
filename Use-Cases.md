@@ -31,7 +31,7 @@ Pattern Lab uses `patternlab-config.json` to process `source/**` into `public/**
 ### Command
 
 ```
-patternlab build --init 
+patternlab init 
 ```
 
 ### Outcome
